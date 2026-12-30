@@ -21,7 +21,7 @@ Practical deep learning experiments focused on making neural networks converge r
 ### Experimentation Pipeline
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="Deep Neural Network Optimization Pipeline" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="Deep Neural Network Optimization Pipeline" width="100%" />
 </div>
 
 ---
